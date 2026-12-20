@@ -13,6 +13,8 @@ authors:
   affiliation: Wilfrid Laurier University
   orcid: https://orcid.org/0000-0002-4033-3235
 version: '2026.12'
+doi: "10.5281/zenodo.25465007"
+commit: "7abd76aae1a62fe5d5a897c0b4865022a37adeb7"
 date-released: '2026-12-20'
 repository-code: https://github.com/SSEconomics/real-time-crude-oil-market-data
 license: CC-BY-4.0
