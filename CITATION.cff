@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: Cite the data release and Benyo, Ellwanger and Snudden (2026). See the README for additional
+  sources by variable and vintage.
+title: Real-Time Data Vintages for the Global Crude Oil Market
+type: dataset
+authors:
+- family-names: Benyo
+  given-names: Eric
+- family-names: Ellwanger
+  given-names: Reinhard
+- family-names: Snudden
+  given-names: Stephen
+  affiliation: Wilfrid Laurier University
+  orcid: https://orcid.org/0000-0002-4033-3235
+version: '2026.12'
+date-released: '2026-12-20'
+repository-code: https://github.com/SSEconomics/real-time-crude-oil-market-data
+license: CC-BY-4.0
+abstract: Monthly vintages of imported crude oil acquisition costs, world oil production and petroleum
+  inventories in the United States and OECD countries. This collection supports real-time forecasting
+  and structural analysis.
+keywords:
+- crude oil
+- real-time data
+- inventories
+- oil production
+- forecasting
+references:
+- type: article
+  title: A reappraisal of real-time forecasts of the real price of oil
+  year: 2026
+  journal: Economic Inquiry
+  doi: 10.1111/ecin.70009
+  authors:
+  - family-names: Benyo
+    given-names: Eric
+  - family-names: Ellwanger
+    given-names: Reinhard
+  - family-names: Snudden
+    given-names: Stephen
+    affiliation: Wilfrid Laurier University
+    orcid: https://orcid.org/0000-0002-4033-3235

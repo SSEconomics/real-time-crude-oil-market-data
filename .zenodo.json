@@ -1,0 +1,27 @@
+{
+  "title": "Real-Time Data Vintages for the Global Crude Oil Market",
+  "upload_type": "dataset",
+  "creators": [
+    {
+      "name": "Benyo, Eric"
+    },
+    {
+      "name": "Ellwanger, Reinhard"
+    },
+    {
+      "name": "Snudden, Stephen",
+      "affiliation": "Wilfrid Laurier University",
+      "orcid": "0000-0002-4033-3235"
+    }
+  ],
+  "description": "Monthly vintages of imported crude oil acquisition costs, world oil production and petroleum inventories in the United States and OECD countries. This collection supports real-time forecasting and structural analysis.",
+  "keywords": [
+    "crude oil",
+    "real-time data",
+    "inventories",
+    "oil production",
+    "forecasting"
+  ],
+  "license": "cc-by-4.0",
+  "notes": "Cite the data release and Benyo, Ellwanger and Snudden (2026). See the README for additional sources by variable and vintage."
+}

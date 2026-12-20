@@ -1,6 +1,5 @@
 # Real-Time Data Vintages for the Global Crude Oil Market
 
-[![DOI](https://zenodo.org/badge/DOI/placeholder.svg)](https://doi.org/10.5281/zenodo.placeholder)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ## Overview
@@ -26,6 +25,9 @@ This repository is intended for **ongoing research and new forecasting exercises
 ---
 
 ## 📝 How to Cite
+
+[Dataset v2026.12](https://github.com/SSEconomics/real-time-crude-oil-market-data/releases/tag/v2026.12) · [Citation](CITATION.cff)
+
 
 If you use this data in your research, please provide the **Primary Citation** below. Additional citations are required if your analysis focuses on specific historical periods or variables.
 
